@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Elenco e capacidades: Back-end (Java, Spring Boot, Python), Front-end e Mobile (React, React Native, JavaScript), Qualidade e Testes (Cucumber, Gherkin, Postman), Infra e DevOps (AWS, Docker, GitLab CI/CD)">
+<style>
+.s{font-family:Georgia, 'Times New Roman', serif}.m{font-family:'Courier New', Courier, monospace}
+
+.spot{animation:spot 9s ease-in-out infinite alternate}
+@keyframes spot{from{transform:translateX(-80px)}to{transform:translateX(880px)}}
+.bar{opacity:.18;animation:bar 8s steps(1) infinite}
+@keyframes bar{0%{opacity:1}25%{opacity:.18}100%{opacity:.18}}
+.b0{animation-delay:0s}
+.b1{animation-delay:2s}
+.b2{animation-delay:4s}
+.b3{animation-delay:6s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <radialGradient id="sp"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <clipPath id="all"><rect width="1000" height="290" rx="10"/></clipPath>
+</defs>
+<g transform="translate(0,0)">
+  <rect x=".75" y=".75" width="233.5" height="288.5" rx="10" fill="#080808" stroke="#2e2e2e" stroke-width="1.5"/>
+  <rect class="bar b0" x="18" y="0" width="199" height="3" fill="#fff"/>
+  <text class="m" x="18" y="34" font-size="11" letter-spacing="3" fill="#6b6b6b">ELENCO 01</text>
+  <text class="s" x="18" y="62" font-size="19" font-weight="700" fill="#fff">Back-end</text>
+  <line x1="18" y1="76" x2="217" y2="76" stroke="#2e2e2e"/>
+  <text class="m" x="18" y="100" font-size="10" letter-spacing="3" fill="#8a8a8a">ESTRELANDO</text>
+  <text class="s" x="18" y="126" font-size="18" fill="#fff">Java</text>
+  <text class="s" x="18" y="151" font-size="18" fill="#fff">Spring Boot</text>
+  <text class="s" x="18" y="176" font-size="18" fill="#fff">Python</text>
+  <text class="s" x="18" y="212" font-size="11.5" font-style="italic" fill="#8a8a8a">com participação especial de</text>
+  <text class="m" x="18" y="232" font-size="11.5" fill="#c4c4c4">Kotlin · Flask · FastAPI</text>
+</g>
+<g transform="translate(255,0)">
+  <rect x=".75" y=".75" width="233.5" height="288.5" rx="10" fill="#080808" stroke="#2e2e2e" stroke-width="1.5"/>
+  <rect class="bar b1" x="18" y="0" width="199" height="3" fill="#fff"/>
+  <text class="m" x="18" y="34" font-size="11" letter-spacing="3" fill="#6b6b6b">ELENCO 02</text>
+  <text class="s" x="18" y="62" font-size="19" font-weight="700" fill="#fff">Front-end &amp; Mobile</text>
+  <line x1="18" y1="76" x2="217" y2="76" stroke="#2e2e2e"/>
+  <text class="m" x="18" y="100" font-size="10" letter-spacing="3" fill="#8a8a8a">ESTRELANDO</text>
+  <text class="s" x="18" y="126" font-size="18" fill="#fff">React</text>
+  <text class="s" x="18" y="151" font-size="18" fill="#fff">React Native</text>
+  <text class="s" x="18" y="176" font-size="18" fill="#fff">JavaScript</text>
+  <text class="s" x="18" y="212" font-size="11.5" font-style="italic" fill="#8a8a8a">com participação especial de</text>
+  <text class="m" x="18" y="232" font-size="11.5" fill="#c4c4c4">Vue</text>
+</g>
+<g transform="translate(510,0)">
+  <rect x=".75" y=".75" width="233.5" height="288.5" rx="10" fill="#080808" stroke="#2e2e2e" stroke-width="1.5"/>
+  <rect class="bar b2" x="18" y="0" width="199" height="3" fill="#fff"/>
+  <text class="m" x="18" y="34" font-size="11" letter-spacing="3" fill="#6b6b6b">ELENCO 03</text>
+  <text class="s" x="18" y="62" font-size="19" font-weight="700" fill="#fff">Qualidade &amp; Testes</text>
+  <line x1="18" y1="76" x2="217" y2="76" stroke="#2e2e2e"/>
+  <text class="m" x="18" y="100" font-size="10" letter-spacing="3" fill="#8a8a8a">ESTRELANDO</text>
+  <text class="s" x="18" y="126" font-size="18" fill="#fff">Cucumber</text>
+  <text class="s" x="18" y="151" font-size="18" fill="#fff">Gherkin</text>
+  <text class="s" x="18" y="176" font-size="18" fill="#fff">Postman</text>
+  <text class="s" x="18" y="212" font-size="11.5" font-style="italic" fill="#8a8a8a">com participação especial de</text>
+  <text class="m" x="18" y="232" font-size="11.5" fill="#c4c4c4">BDD · API Testing</text>
+  <text class="m" x="18" y="249" font-size="11.5" fill="#c4c4c4">Integration Testing</text>
+</g>
+<g transform="translate(765,0)">
+  <rect x=".75" y=".75" width="233.5" height="288.5" rx="10" fill="#080808" stroke="#2e2e2e" stroke-width="1.5"/>
+  <rect class="bar b3" x="18" y="0" width="199" height="3" fill="#fff"/>
+  <text class="m" x="18" y="34" font-size="11" letter-spacing="3" fill="#6b6b6b">ELENCO 04</text>
+  <text class="s" x="18" y="62" font-size="19" font-weight="700" fill="#fff">Infra &amp; DevOps</text>
+  <line x1="18" y1="76" x2="217" y2="76" stroke="#2e2e2e"/>
+  <text class="m" x="18" y="100" font-size="10" letter-spacing="3" fill="#8a8a8a">ESTRELANDO</text>
+  <text class="s" x="18" y="126" font-size="18" fill="#fff">AWS</text>
+  <text class="s" x="18" y="151" font-size="18" fill="#fff">Docker</text>
+  <text class="s" x="18" y="176" font-size="18" fill="#fff">GitLab CI/CD</text>
+  <text class="s" x="18" y="212" font-size="11.5" font-style="italic" fill="#8a8a8a">com participação especial de</text>
+  <text class="m" x="18" y="232" font-size="11.5" fill="#c4c4c4">EC2 · S3 · RDS · IAM</text>
+  <text class="m" x="18" y="249" font-size="11.5" fill="#c4c4c4">Amazon Location Service</text>
+  <text class="m" x="18" y="266" font-size="11.5" fill="#c4c4c4">Git · GitHub</text>
+</g>
+<g clip-path="url(#all)"><ellipse class="spot" cx="100" cy="145" rx="190" ry="210" fill="url(#sp)"/></g>
+</svg>
